@@ -1677,12 +1677,12 @@ metafile = true
 
 [[files]]
 file = "mods/diorama-framed.pw.toml"
-hash = "1e645b6b70d525f67169523d3d4b7ed4eda82954dd95012e1e76bddd20d8668b"
+hash = "a504cb3187f460c1fd84cd1c09cd11ec89af15c87162676d27dcf9693b4c9af0"
 metafile = true
 
 [[files]]
 file = "mods/diorama-map.pw.toml"
-hash = "374d2ccbcc78fc95a6f895c7078c9aca86a7f7909632963cdfd46e87d1875f3a"
+hash = "a18b00cfb691fcbde018a43d08372599a3c2bb70c89541110c375691d6b03b04"
 metafile = true
 
 [[files]]

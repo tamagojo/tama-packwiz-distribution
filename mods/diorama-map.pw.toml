@@ -1,4 +1,4 @@
-name = "Diorama"
+name = "Diorama (3D maps)"
 filename = "diorama-0.13.0+neoforge-1.21.1.jar"
 side = "client"
 
@@ -14,4 +14,4 @@ version = "z0hfNJpM"
 [option]
 optional = true
 default = false
-description = "Adds an angled 3D minimap and world map. Can be used on its own."
+description = "Adds a 3D minimap and world map. You see your world from an angle, like a miniature model, so you can see the sides of buildings, trees and cliffs. Select this alone for the maps, or add Diorama Framed for extra detail."

@@ -14,4 +14,4 @@ version = "MtT6sK6J"
 [option]
 optional = true
 default = false
-description = "Select Diorama too or Minecraft will fail to start. Shows FramedBlocks colors on the map and adds optional indoor zoom."
+description = "Requires Diorama. Select both options to use this add-on. It shows the materials you used on FramedBlocks instead of plain frames on the map. It can also zoom in automatically inside buildings and caves."
