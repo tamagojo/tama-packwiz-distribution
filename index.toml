@@ -1413,6 +1413,10 @@ file = "mods/LocalGpuLog-1.1.0-neoforge-1.21.1.jar"
 hash = "4a26af2d003391453f94262c0462140ab31e5c652ba984e010264420ab596968"
 
 [[files]]
+file = "mods/PackMenuFilters-1.0.jar"
+hash = "efa2e80fa6763552a0394d7bdde40ba62512af4a2af2fab443dfab797812d245"
+
+[[files]]
 file = "mods/ae2.pw.toml"
 hash = "e5a4c0315e40bab4b2ba410dd5d2dd8b7662eaea525c1b2e6bebfa35fe3e71c7"
 metafile = true
