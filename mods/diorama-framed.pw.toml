@@ -1,0 +1,17 @@
+name = "Diorama Framed (requires Diorama)"
+filename = "dioramaframed-neoforge-1.21.1-0.1.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/NSsApNCB/versions/MtT6sK6J/dioramaframed-neoforge-1.21.1-0.1.0.jar"
+hash-format = "sha512"
+hash = "a9151dd96ef3e74824b31fd7a0f004b17f3357dde8bc8d96d35e1adb654931ed5e1e967b85db407c2127c10feeb55373a554d2058d027420be6e7843ac86b2dc"
+
+[update.modrinth]
+mod-id = "NSsApNCB"
+version = "MtT6sK6J"
+
+[option]
+optional = true
+default = false
+description = "Select Diorama too or Minecraft will fail to start. Shows FramedBlocks colors on the map and adds optional indoor zoom."
