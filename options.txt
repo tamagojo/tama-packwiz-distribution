@@ -1,4 +1,5 @@
 version:3955
+resourcePacks:["vanilla","fabric","mod_resources","moonlight:merged_pack","loconautics_color_variants_assets","file/FA+Player-v1.1.zip"]
 key_key.attack:key.mouse.left
 key_key.use:key.mouse.right
 key_key.forward:key.keyboard.w
