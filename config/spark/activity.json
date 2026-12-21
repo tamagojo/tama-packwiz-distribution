@@ -1,0 +1,15 @@
+[
+  {
+    "user": {
+      "type": "player",
+      "name": "NULLhn00",
+      "uniqueId": "7b72aa76-e9aa-4f47-80be-6ea8fbe77956"
+    },
+    "time": 1797742231653,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/9QXGfF2wKR"
+    }
+  }
+]

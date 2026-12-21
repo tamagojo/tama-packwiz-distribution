@@ -1,0 +1,18 @@
+#When true, Create Lanterns flight is locked behind the configured advancements.
+advancementGatesEnabled = true
+#Advancement required to start flying. Default: Withering Heights (summon the Wither).
+flightUnlockAdvancement = "minecraft:nether/summon_wither"
+#Advancement that restores normal Create Lanterns flight. Default: Sky's the Limit (obtain an elytra).
+fullFlightUnlockAdvancement = "minecraft:end/elytra"
+#Optional advancement for 100% flight. Leave empty to keep elytra flight partial.
+finalFlightUnlockAdvancement = ""
+#Flight speed and maximum speed before the full unlock, multiplied against Create Lanterns' configured values. This value is intentionally unrestricted.
+limitedSpeedMultiplier = 0.2
+#Flight energy spent per block before the full unlock, multiplied against Create Lanterns' configured value. Hovering cost is unchanged.
+limitedEnergyPerBlockMultiplier = 1.5
+#Flight speed after the elytra unlock, multiplied against Create Lanterns' configured values.
+elytraSpeedMultiplier = 0.5
+#Server-chat message when a player unlocks limited flight. Leave empty to disable.
+flightUnlockMessage = ""
+#Server-chat message when a player unlocks full flight. Leave empty to disable.
+fullFlightUnlockMessage = ""

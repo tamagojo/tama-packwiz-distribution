@@ -1,0 +1,41 @@
+{
+  "type": "create:mechanical_crafting",
+  "category": "misc",
+  "accept_mirrored": true,
+  "pattern": [
+    "SEIIIIIES",
+    "FCNCKCNFA",
+    "SEIIIIIES"
+  ],
+  "key": {
+    "S": {
+      "item": "create:sturdy_sheet"
+    },
+    "E": {
+      "item": "createlanterns:emitter_plating"
+    },
+    "I": {
+      "item": "minecraft:iron_block"
+    },
+    "F": {
+      "item": "createlanterns:focusing_lens"
+    },
+    "C": {
+      "item": "createlanterns:beam_coil"
+    },
+    "N": {
+      "item": "minecraft:nether_star"
+    },
+    "K": {
+      "item": "createlanterns:laser_core"
+    },
+    "A": {
+      "item": "simulated:laser_pointer"
+    }
+  },
+  "result": {
+    "id": "createlanterns:laser_rifle",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,13 @@
+name = "Spellslinger"
+filename = "spellslinger-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/gblHxD2a/versions/eDQARWVH/spellslinger-1.0.1.jar"
+hash-format = "sha512"
+hash = "00a414653ac9189bc85a1b6395ad6cf0c3c34b5892eba9b5954a3a3d3fc1b1dbe60d9b3f9346be5d1712ea967408fdbf81d6107f84881d52dcd12067550b75d5"
+
+[update]
+[update.modrinth]
+mod-id = "gblHxD2a"
+version = "eDQARWVH"

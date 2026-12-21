@@ -1,0 +1,13 @@
+name = "Create: Lanterns"
+filename = "createlanterns-alpha-20.63.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DsO7UOKS/versions/pJ18bZkv/createlanterns-alpha-20.63.jar"
+hash-format = "sha512"
+hash = "09de8cb85ab4b6c950c272f1327cd977ca3e932d1913cbbc0b289cf4a0158c71976b3da073688ac521e2f936e23f56d6be750022343045943eab822d0645a1d5"
+
+[update]
+[update.modrinth]
+mod-id = "DsO7UOKS"
+version = "pJ18bZkv"

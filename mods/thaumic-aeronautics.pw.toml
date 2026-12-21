@@ -1,0 +1,13 @@
+name = "Thaumic Aeronautics"
+filename = "thaumic_aeronautics-1.21.1-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "fb0ee11553fc915fa3fecb8347bdcfc4126096a5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10156669
+project-id = 1733694

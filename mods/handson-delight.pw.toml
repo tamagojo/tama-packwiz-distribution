@@ -1,0 +1,13 @@
+name = "Hands-On Delight"
+filename = "handson_delight-neoforge-1.21.1-1.9.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/akw8BJFr/versions/z5FSufgp/handson_delight-neoforge-1.21.1-1.9.1.jar"
+hash-format = "sha512"
+hash = "4ca92fb5ca6bdb151c63eac9122b15ada6f4ed2d64cb4fd770f6f916c5d44b229efcbf56d865377487ae083518b99395ec0b8b7da14b7d522fd8bc768470c047"
+
+[update]
+[update.modrinth]
+mod-id = "akw8BJFr"
+version = "z5FSufgp"

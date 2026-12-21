@@ -1,0 +1,13 @@
+name = "CEE: Voltworks"
+filename = "create-voltworks-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/grp5vo04/versions/WTBUabnJ/create-voltworks-1.21.1-1.0.0.jar"
+hash-format = "sha512"
+hash = "203007424ea52a5abf5e94663a5a98b3b65e6ea4001ed10fecc78cf49b77aab8971041050b3962cbb158775283c643f73b087d043bfbe3b15879a8d0dc29bf8c"
+
+[update]
+[update.modrinth]
+mod-id = "grp5vo04"
+version = "WTBUabnJ"

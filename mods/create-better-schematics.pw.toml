@@ -1,0 +1,13 @@
+name = "Create: Better Schematics"
+filename = "create_better_schematics-neoforge-1.21.1-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/EHsTEg2g/versions/MWsbsoJH/create_better_schematics-neoforge-1.21.1-1.0.1.jar"
+hash-format = "sha512"
+hash = "7d66409b8b46a7cfd4834027564b5ef19809f97ce93d0bb9bffdac2701c362b1f9f8f109e3c3666f4ec9f8862353193beac1c195c511f9cde871b2f88b094187"
+
+[update]
+[update.modrinth]
+mod-id = "EHsTEg2g"
+version = "MWsbsoJH"

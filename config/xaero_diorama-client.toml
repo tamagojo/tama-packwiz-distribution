@@ -1,0 +1,7 @@
+[ui]
+	#Show the 3D button in Xaero's fullscreen map.
+	showButton = true
+
+[sync]
+	#Keep Xaero's waypoints and Diorama's waypoints the same. On by default.
+	syncEnabled = true

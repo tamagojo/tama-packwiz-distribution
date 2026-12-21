@@ -1,0 +1,13 @@
+name = "Pym"
+filename = "pym-0.8.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/UcroN4fZ/versions/TSTQQVIV/pym-0.8.0.jar"
+hash-format = "sha512"
+hash = "8890c0ecffc42a43793cfd1000d972811918605556bd0aa7a0eeb7127458984ed6316623caefb50f9b507f90d7fd5307cd7767e391c865409cd8b449a294b3c4"
+
+[update]
+[update.modrinth]
+mod-id = "UcroN4fZ"
+version = "TSTQQVIV"

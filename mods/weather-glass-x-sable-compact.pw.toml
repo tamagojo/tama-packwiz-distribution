@@ -1,0 +1,13 @@
+name = "Weather Glass X Sable Compact"
+filename = "wgsablebridge-0.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8ae5242d051baee284f96b08dcf567e8bb9f8c75"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9958730
+project-id = 1845657
