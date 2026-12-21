@@ -1,0 +1,12 @@
+name = "Fresh Animations: Player Compats"
+filename = "FA-Player-Compats-1.3.7-mc1.21.1.zip"
+side = "client"
+
+[download]
+hash = "c037ef7aced2e869a072510ffee2412aaaaf2f8ef08058b546c64e7b2d3e8077a2367e7470a63df3f4c4eb1dfabf0345eedfe9503e30a05594729132596116a9"
+hash-format = "sha512"
+url = "https://cdn.modrinth.com/data/Om9U7Mdv/versions/kkTYY2pZ/FA-Player-Compats-1.3.7-mc1.21.1.zip"
+
+[update.modrinth]
+mod-id = "Om9U7Mdv"
+version = "kkTYY2pZ"

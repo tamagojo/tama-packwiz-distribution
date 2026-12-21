@@ -1,0 +1,17 @@
+[effects]
+	#Draw Doom's magic as pixel art, like the blocks around it. Off draws it smooth.
+	pixelArt = true
+	#How many sparks, motes and smoke puffs each spell makes. 1 is normal.
+	# Default: 1.0
+	# Range: 0.1 ~ 2.0
+	density = 1.0
+	#How hard the camera shakes near great spells. 0 turns it off.
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	shake = 1.0
+
+[menus]
+	#Show Doom on his throne behind the main menu, with the buttons on the right. Off keeps the game's own title screen.
+	doomTitle = false
+	#Play the short scene of Doom rising from the dark when the game opens. Any key skips it.
+	introScene = false

@@ -1,0 +1,12 @@
+name = "For I Am Doom"
+filename = "for-i-am-doom-0.3.1.jar"
+side = "both"
+
+[download]
+hash = "1b145479213d463155076ff1a3ba299ca3b2273e"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10481082
+project-id = 1885387

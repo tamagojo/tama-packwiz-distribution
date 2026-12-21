@@ -1,0 +1,12 @@
+name = "Iron's Arms 'n Artifice ADS / Iron Sights"
+filename = "ads_irons-1.0.0.jar"
+side = "both"
+
+[download]
+hash = "6005ce9020ee93d65542d31718332159e59d6583"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9744697
+project-id = 1822636

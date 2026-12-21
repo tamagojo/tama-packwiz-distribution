@@ -836,6 +836,16 @@ hash = "c1048c2d0455dbc9510aee18da9ad728cf21ca7307aaea4c3a5490ac90f3bb2d"
 preserve = true
 
 [[files]]
+file = "config/drdoom-client.toml"
+hash = "2f61b540414c46a80a9fc40df15ffecced653c5d4c56ecf0af9f0f58685c03c2"
+preserve = true
+
+[[files]]
+file = "config/drdoom-server.toml"
+hash = "b418228a9eefe953a5760011a80b106e8f1bef13463fd5621b97163f8a42f329"
+preserve = true
+
+[[files]]
 file = "config/drivebywire-common.toml"
 hash = "3bdc58f943d72ff54aa92e0efd1f50613f93d4cd54798e05ef0793c4c3f61dab"
 preserve = true
@@ -1765,6 +1775,10 @@ file = "mods/HideLanternsSMP-1.0.jar"
 hash = "b0ecfc3d81d4a9ebfd4a1e91de278fa9611f922e387cc8f3f6fda02b42e0b8c2"
 
 [[files]]
+file = "mods/LaFaDoom-1.4.jar"
+hash = "2cfec74e66a578f4189d8ccae89488b8cedb1ca6a76f073d88053b1bbce74679"
+
+[[files]]
 file = "mods/LocalGpuLog-1.1.0-neoforge-1.21.1.jar"
 hash = "4a26af2d003391453f94262c0462140ab31e5c652ba984e010264420ab596968"
 
@@ -1864,7 +1878,7 @@ metafile = true
 
 [[files]]
 file = "mods/controlify.pw.toml"
-hash = "2b61d5100f1db31c7928ba7de237c5f863926c49a4bf53fcce27bf0371ec0575"
+hash = "e753411e53ae58f46754b5ef60e70af81a9ec6b5e31f99c47777cc59fbbc5fe4"
 metafile = true
 
 [[files]]
@@ -2152,6 +2166,11 @@ hash = "9ab20de2d63037f055d6b614013389e0198068bab536dfd62eebd913e5222fe1"
 metafile = true
 
 [[files]]
+file = "mods/for-i-am-doom.pw.toml"
+hash = "939881e901c3beefe874a713b3445cde30b9b1bde975728f33ba5c44c2874199"
+metafile = true
+
+[[files]]
 file = "mods/forgified-fabric-api.pw.toml"
 hash = "981e52e1c4a97465921342f556cced335c6c75cdb050e9fc528d52cf4ff88b79"
 metafile = true
@@ -2249,6 +2268,11 @@ metafile = true
 [[files]]
 file = "mods/iris.pw.toml"
 hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
+metafile = true
+
+[[files]]
+file = "mods/irons-arms-n-artifice-ads-irons-sights.pw.toml"
+hash = "3ce00f3a9981ce26570ea81de75b77d828195e4a507787344a9df277a94836f9"
 metafile = true
 
 [[files]]
@@ -2440,6 +2464,11 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
+file = "mods/platform.pw.toml"
+hash = "75c8840611ad499bb4a77dd7c7e78a538d4cde3a573d215d41c1fbe57538e174"
+metafile = true
+
+[[files]]
 file = "mods/playeranimator.pw.toml"
 hash = "93284ca7f2f23f0bb76d42b797cabf2aea1914ee9825bec82bf6ffe4c60dda0d"
 metafile = true
@@ -2595,6 +2624,11 @@ hash = "7b4d98d9a07495eb4c8e7181a6fbff38ffed9cec7995104937cd17b764dcd9e0"
 metafile = true
 
 [[files]]
+file = "mods/transmog.pw.toml"
+hash = "a11098914adc83998b72c390c65edc62f4aacccd6dc3dacd1d433ce66707b568"
+metafile = true
+
+[[files]]
 file = "mods/turbo-for-distant-horizons.pw.toml"
 hash = "8cd3fc3135e0215612b94c2befc38b14ad6948d0726813f4ebb9e51e55b0aa3a"
 metafile = true
@@ -2602,6 +2636,11 @@ metafile = true
 [[files]]
 file = "mods/txnilib.pw.toml"
 hash = "d8d3e87f89e24ea6efe5d0e65f72f21c5763155f3cbaf5533ece4d568d9921ff"
+metafile = true
+
+[[files]]
+file = "mods/vanillabackport.pw.toml"
+hash = "f9bb353f4967992bf5a39ad2dc97776969f177130dfd6d596ba1b60eaab0886b"
 metafile = true
 
 [[files]]
@@ -2631,7 +2670,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "e12b4b0433b36472ec3bb53acb06b058c36544d9c4c886bc47c4739f6721e731"
+hash = "ae8be5b98ed762c53884bb4ad7173f59bbb2c254b59b5f36beeba864c16e1b32"
 preserve = true
 
 [[files]]
@@ -2640,8 +2679,13 @@ hash = "2e1a6866e4366cebe200dcf71ab52923b7653f76dc48741b93411ee3bf77372a"
 metafile = true
 
 [[files]]
+file = "resourcepacks/fresh-animations-player-compats.pw.toml"
+hash = "1736eba636f5aa3f704ce0523e9da49c05ed059e287d75cff436e7f6bf4cafdb"
+metafile = true
+
+[[files]]
 file = "resourcepacks/fresh-animations.pw.toml"
-hash = "817c682d213e4d8ef43a4b1c674c17970b2368dee45b793f53e009f4f4a95384"
+hash = "742f4b07528ec106652d911587cc261a8f1a9d9c1fb1fa378058185a5f2f9ca9"
 metafile = true
 
 [[files]]

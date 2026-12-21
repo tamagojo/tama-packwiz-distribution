@@ -1,0 +1,39 @@
+#How Doom's powers behave in this world.
+[powers]
+	#How hard Doom's powers hit. 1 is normal.
+	# Default: 1.6
+	# Range: 0.0 ~ 10.0
+	powerScale = 1.6
+	#How much power the suit gets back each tick.
+	# Default: 0.34
+	# Range: 0.0 ~ 10.0
+	powerRegen = 0.34
+	#Whether a full Doom Blast breaks blocks where it lands.
+	blastBreaksBlocks = false
+	#Whether Kneel also works on other players who can be hurt.
+	kneelPlayers = true
+
+#How the suit flies.
+[flight]
+	#Whether the full suit lets its wearer fly.
+	enabled = true
+	#How fast the suit flies. Creative flight is 0.05.
+	# Default: 0.14
+	# Range: 0.01 ~ 0.6
+	topSpeed = 0.14
+
+#Doom's robots.
+[doombots]
+	#How many ticks a summoned Doombot stays before it leaves.
+	# Default: 2400
+	# Range: 100 ~ 72000
+	life = 2400
+	#Seconds before one of your Doombots can take a killing blow for you again. 0 turns it off.
+	# Default: 600
+	# Range: 0 ~ 86400
+	decoyCooldown = 600
+
+#How the world treats Doom.
+[diplomacy]
+	#Whether iron golems leave Doom be, villagers bow and haggle less, and raid captains flee him.
+	diplomaticImmunity = true
