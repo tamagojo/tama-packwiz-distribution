@@ -1775,6 +1775,10 @@ file = "mods/HideLanternsSMP-1.0.jar"
 hash = "b0ecfc3d81d4a9ebfd4a1e91de278fa9611f922e387cc8f3f6fda02b42e0b8c2"
 
 [[files]]
+file = "mods/LaFaCleave-1.0.jar"
+hash = "53993d375bce4b4d5352ad80fdb5e9ee70d67b9f1a7ede92ed2fde93e2b0586e"
+
+[[files]]
 file = "mods/LaFaDoom-1.4.jar"
 hash = "2cfec74e66a578f4189d8ccae89488b8cedb1ca6a76f073d88053b1bbce74679"
 
@@ -1859,6 +1863,11 @@ metafile = true
 [[files]]
 file = "mods/citadel-1.21.1-port.pw.toml"
 hash = "80d7af83c244304212b8d95ab2e3525b3eeae02f31e41474c2cdec2f4d370723"
+metafile = true
+
+[[files]]
+file = "mods/cleave.pw.toml"
+hash = "0bbbbee8cf1152eac5a291fc3989f519da134dc3b5a10f17c99890a6a9079da9"
 metafile = true
 
 [[files]]

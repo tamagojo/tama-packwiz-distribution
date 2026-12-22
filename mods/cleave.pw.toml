@@ -1,0 +1,12 @@
+filename = 'cleave-0.1.0.jar'
+name = 'Cleave'
+side = "both"
+
+[download]
+hash = '733883a1eb93ca9bafdf02c3b1d438f219b5a5ed'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 10302283
+project-id = 1874663
