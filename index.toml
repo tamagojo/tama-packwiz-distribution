@@ -1783,6 +1783,10 @@ file = "mods/LaFaDoom-1.4.jar"
 hash = "2cfec74e66a578f4189d8ccae89488b8cedb1ca6a76f073d88053b1bbce74679"
 
 [[files]]
+file = "mods/LaFaFight-1.0.0.jar"
+hash = "12adf034308c64b868c3c36eb4b6a8bb4ad4ed6e6e082e2350b5c9d68b73098d"
+
+[[files]]
 file = "mods/LocalGpuLog-1.1.0-neoforge-1.21.1.jar"
 hash = "4a26af2d003391453f94262c0462140ab31e5c652ba984e010264420ab596968"
 
@@ -2132,6 +2136,11 @@ metafile = true
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
 hash = "779e9bfc1649d279c4982068ee4d56c518a835eec4db140b8cb486799b182d3c"
+metafile = true
+
+[[files]]
+file = "mods/epic-fight.pw.toml"
+hash = "70d2f8f4eb121355c678430ce9e8530516b54fddec6e07fc7961d573301cc2db"
 metafile = true
 
 [[files]]
@@ -2655,6 +2664,11 @@ metafile = true
 [[files]]
 file = "mods/vanillabackport.pw.toml"
 hash = "f9bb353f4967992bf5a39ad2dc97776969f177130dfd6d596ba1b60eaab0886b"
+metafile = true
+
+[[files]]
+file = "mods/weapons-of-miracles.pw.toml"
+hash = "8f13d88c0c3590921cdc640991a7512f0133c0e39bda3057cd4044ae665efb88"
 metafile = true
 
 [[files]]
