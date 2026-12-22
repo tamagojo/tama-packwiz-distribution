@@ -1980,6 +1980,11 @@ hash = "aef81ca45d9269f5ec626e5bb0789f87ecd40bb86fdbd22095563294b12e52f7"
 metafile = true
 
 [[files]]
+file = "mods/create-factory-controller.pw.toml"
+hash = "e47d25fe605d4b3bf02137c5580f5b96b80c8948aea8aea2368626486ed67807"
+metafile = true
+
+[[files]]
 file = "mods/create-lanterns-balanced-flight.pw.toml"
 hash = "71746e6b087d7943ab2853dcf6b28f64988c23a1ef94f5ef8682394616fb6566"
 metafile = true
