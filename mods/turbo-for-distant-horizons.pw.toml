@@ -1,6 +1,6 @@
 name = "Turbo for Distant Horizons"
 filename = "dhturbo-neoforge-1.21.1-1.6.4.jar"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/hPK04GEA/versions/fu6naBWD/dhturbo-neoforge-1.21.1-1.6.4.jar"
