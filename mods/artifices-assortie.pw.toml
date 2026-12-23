@@ -1,0 +1,12 @@
+name = "Artifices Assortie"
+filename = "artificesassortie-1.21.1-0.3.1.jar"
+side = "both"
+
+[download]
+hash = "bf6853e4814b5996056d842d28dcc6644460ee43"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10247476
+project-id = 1796239

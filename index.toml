@@ -1775,16 +1775,24 @@ file = "mods/HideLanternsSMP-1.0.jar"
 hash = "b0ecfc3d81d4a9ebfd4a1e91de278fa9611f922e387cc8f3f6fda02b42e0b8c2"
 
 [[files]]
+file = "mods/LaFaAdaptive.jar"
+hash = "189c50d8775cf5e07602757cb8302965784d1e891d80c2885027546292d41a6f"
+
+[[files]]
 file = "mods/LaFaCleave-1.0.jar"
 hash = "53993d375bce4b4d5352ad80fdb5e9ee70d67b9f1a7ede92ed2fde93e2b0586e"
 
 [[files]]
-file = "mods/LaFaDoom-1.4.jar"
-hash = "2cfec74e66a578f4189d8ccae89488b8cedb1ca6a76f073d88053b1bbce74679"
+file = "mods/LaFaDoom-1.5.jar"
+hash = "53625bbb6873458bba9747ea746277c41fb1c6506b074136b31051272e89d5a7"
 
 [[files]]
 file = "mods/LaFaFight-1.0.0.jar"
 hash = "252b56475ffd7ee2f33fa2c4bd5d1a645de17ba78e128aef89d9e62ce11ee0b4"
+
+[[files]]
+file = "mods/LaFaGuns.jar"
+hash = "a3ab9af3f4099eaa0b1e185b81b493b5e52930bcac93962d0243b6cb0d201723"
 
 [[files]]
 file = "mods/LocalGpuLog-1.1.0-neoforge-1.21.1.jar"
@@ -1815,8 +1823,13 @@ hash = "21347d7f9c96cebacb7238dbef2670e2906a11572606016c8184e9485947dacc"
 metafile = true
 
 [[files]]
+file = "mods/artifices-assortie.pw.toml"
+hash = "f93034019da9d2c97f9aca3bc7add378381c3627a824b741df473d8df6387c06"
+metafile = true
+
+[[files]]
 file = "mods/asyncparticles.pw.toml"
-hash = "63a480658fe7579453ce3e18d9a1622d062767ecfb09fdf18ceb6db47b560f23"
+hash = "0d6505ebe5ec8e536499e02dfb06ac55de106b3fc7034661fe0c065771bb18ed"
 metafile = true
 
 [[files]]
@@ -1861,7 +1874,7 @@ metafile = true
 
 [[files]]
 file = "mods/chatanimation.pw.toml"
-hash = "fcfacd2acbc4c9d3e62406ff7d212412324dd7767a0fd2ff4f58c91ac51c8850"
+hash = "452225b42720ba432bda88e31ec4fc11bd8783ae078012a5dca8bb2946f43079"
 metafile = true
 
 [[files]]
@@ -1876,7 +1889,7 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "75181b55e0407d1fca1e2f346c6501f919f5109545990ddfb66db9cd1b771f8a"
+hash = "9ee624f820caf21d82e85b82e14834285db3191aa718c5eddb8df1e07f405b04"
 metafile = true
 
 [[files]]
@@ -2060,7 +2073,7 @@ metafile = true
 
 [[files]]
 file = "mods/diegesis-api.pw.toml"
-hash = "7b69a1a43875959fe8b1ecb7ea98c2f9fc95bdebc07cf9c8ea21f272ac7f63b7"
+hash = "edb28a0ea3aa964c8c422d9199b89f6770d799279a1d18dff3e907512a09bf2e"
 metafile = true
 
 [[files]]
@@ -2070,7 +2083,7 @@ metafile = true
 
 [[files]]
 file = "mods/diorama-map.pw.toml"
-hash = "a18b00cfb691fcbde018a43d08372599a3c2bb70c89541110c375691d6b03b04"
+hash = "eb15368a55b430676cd0287934501a40ae7967fc9918a1cc2a14191237829f63"
 metafile = true
 
 [[files]]
@@ -2125,7 +2138,7 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "a2102d055abf9d16de0aac321ff9aada39c76d91007c846552aca16f6c3d05c0"
+hash = "bb0d2b1dc28b9662539d7eec71663c085539f9ca3af289e217ce965d48f06a77"
 metafile = true
 
 [[files]]
@@ -2135,7 +2148,7 @@ metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "779e9bfc1649d279c4982068ee4d56c518a835eec4db140b8cb486799b182d3c"
+hash = "b5407b55aaf6beaa5d999680e6728d3bbcc08243692820b7da69cc3ee6a31af0"
 metafile = true
 
 [[files]]
@@ -2190,7 +2203,7 @@ metafile = true
 
 [[files]]
 file = "mods/for-i-am-doom.pw.toml"
-hash = "939881e901c3beefe874a713b3445cde30b9b1bde975728f33ba5c44c2874199"
+hash = "2039a174bee09bc5562957cd5b49b611613dfb4d846a1ccf0dcbcee1f97e4713"
 metafile = true
 
 [[files]]
@@ -2210,7 +2223,7 @@ metafile = true
 
 [[files]]
 file = "mods/fwa.pw.toml"
-hash = "7dda1dbc88d1244411bfc2692df35e196d7019bc31a68154a397902b0137b9d0"
+hash = "5cb0fee9ac71abdbf93795aa9383f224916b47fd2d9a92df7be9c31a716a2ac4"
 metafile = true
 
 [[files]]
@@ -2370,7 +2383,7 @@ metafile = true
 
 [[files]]
 file = "mods/living-wind.pw.toml"
-hash = "a7dbcccfe54c84544a749badf32a90bbf45bdc7eba6d5442be81f35bcf79952e"
+hash = "96ec44314b4470b646227c193cf38536b2b4e710130720dc420fc31df16a5b52"
 metafile = true
 
 [[files]]
@@ -2439,7 +2452,7 @@ metafile = true
 
 [[files]]
 file = "mods/obe.pw.toml"
-hash = "0196ee5518c70787a826002d03f57622e61a10948bfee65678c0b6fdc6df7fc4"
+hash = "b8c9dee31e12d97c6a726f6c82aa2400be8984b9994c9c13b6577c6c79a5e080"
 metafile = true
 
 [[files]]
@@ -2454,7 +2467,7 @@ metafile = true
 
 [[files]]
 file = "mods/particle-rain-x-aeronautics-compat.pw.toml"
-hash = "195792938c5d307d708dbbd78afc9a5c0cf1d933b5be1fe1d1458d69da635614"
+hash = "91b791a97efa9614475ec1865a1b2b288f0272fd8134f43f9ac2f6e81c88712d"
 metafile = true
 
 [[files]]
@@ -2598,7 +2611,7 @@ metafile = true
 
 [[files]]
 file = "mods/supplementaries.pw.toml"
-hash = "5f43daeca7f7fd7c869fd5722d2eb46f8feb31d9fbff108b921042903bdaff4c"
+hash = "7ad2f79116328f1651d94c8cda9340881430d847f31fd7ca87b601bca34be002"
 metafile = true
 
 [[files]]
@@ -2628,7 +2641,7 @@ metafile = true
 
 [[files]]
 file = "mods/thaumaturge-optimization.pw.toml"
-hash = "9e6035fef903b0ab7ea259a850a907d10179063bbe104e5b75805d8a2a552933"
+hash = "8dddc5ad700057580bef41f04b09ca7b1d9170ee0abb09c5c35a7ef6286b597e"
 metafile = true
 
 [[files]]
@@ -2653,12 +2666,12 @@ metafile = true
 
 [[files]]
 file = "mods/turbo-for-distant-horizons.pw.toml"
-hash = "0063b95716c4566b1f5f416460dad106b1370bf00d7814156bbbf2de4ab82452"
+hash = "580409c8aeebe954919ee77a1519056728fa446286fbb3579424cf36a279d164"
 metafile = true
 
 [[files]]
 file = "mods/txnilib.pw.toml"
-hash = "d8d3e87f89e24ea6efe5d0e65f72f21c5763155f3cbaf5533ece4d568d9921ff"
+hash = "c6ff88922125e44f8da52fbb56a69610ce8a0cea0160f2450163d65b426069c8"
 metafile = true
 
 [[files]]

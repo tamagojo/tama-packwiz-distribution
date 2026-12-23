@@ -1,13 +1,13 @@
 name = "Particle Rain x Aeronautics Compat"
-filename = "particlerain-x-aeronautics-compat-1.0.5-1.21.1-neoforge.jar"
+filename = "particlerain-x-aeronautics-compat-1.0.7-1.21.1-neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "1d49dda2eaccb2527540a75436614b909f4abe4e"
+hash = "fc5d2b7c452499a9f5533a4fc0807c39370eede4"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9529497
+file-id = 10304414
 project-id = 1794474

@@ -1,13 +1,13 @@
 name = "Thaumaturge Optimization"
-filename = "ThaumaturgeOptimization-1.21.1-NeoForge-1.4.1.jar"
+filename = "ThaumaturgeOptimization-1.21.1-NeoForge-1.6.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "54caf9386b40428728bab6204ddb6699e591b35e"
+hash = "df412d7b435b34631840e804204f1b249a2df238"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9844553
+file-id = 10342544
 project-id = 1796128
