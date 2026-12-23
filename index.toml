@@ -1795,6 +1795,10 @@ file = "mods/LaFaGuns.jar"
 hash = "a3ab9af3f4099eaa0b1e185b81b493b5e52930bcac93962d0243b6cb0d201723"
 
 [[files]]
+file = "mods/LaFaSable.jar"
+hash = "a50df73b7001b40fd522c39bb89955718226ccd12b417ecdb2b7cd3d81cbb511"
+
+[[files]]
 file = "mods/LocalGpuLog-1.1.0-neoforge-1.21.1.jar"
 hash = "4a26af2d003391453f94262c0462140ab31e5c652ba984e010264420ab596968"
 
