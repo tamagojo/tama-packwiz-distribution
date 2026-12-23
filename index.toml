@@ -1882,6 +1882,11 @@ hash = "452225b42720ba432bda88e31ec4fc11bd8783ae078012a5dca8bb2946f43079"
 metafile = true
 
 [[files]]
+file = "mods/chisel-reborn.pw.toml"
+hash = "1d2d344b9e5fa73fbdb50038bee37c6142bee47ef37ac480fe96ab50fa723017"
+metafile = true
+
+[[files]]
 file = "mods/citadel-1.21.1-port.pw.toml"
 hash = "80d7af83c244304212b8d95ab2e3525b3eeae02f31e41474c2cdec2f4d370723"
 metafile = true
@@ -2051,6 +2056,11 @@ hash = "34d808989e71221b8e01a44bc8031f20af1c94981acb0cba4669e0e58be69629"
 metafile = true
 
 [[files]]
+file = "mods/create-ultimine.pw.toml"
+hash = "bc3a813b45d30ee0917bc53ad34973da5069bfb23eef7cb1ff95ccebbd8b43a5"
+metafile = true
+
+[[files]]
 file = "mods/create.pw.toml"
 hash = "dcaf5f2e28db0b9a127d0167456832341045ddc9aec058c3d9fcf53f618d2404"
 metafile = true
@@ -2058,6 +2068,11 @@ metafile = true
 [[files]]
 file = "mods/createaddition.pw.toml"
 hash = "e5052e0fcba9af1e3c6c0734829b441bc5a23012108bf203ca01825ca12ff6b1"
+metafile = true
+
+[[files]]
+file = "mods/cryonicconfig.pw.toml"
+hash = "7235abf868cf7f17e6118ebca7032bb5113575a9716ade700a6870351472cfd9"
 metafile = true
 
 [[files]]
@@ -2223,6 +2238,16 @@ metafile = true
 [[files]]
 file = "mods/framework.pw.toml"
 hash = "dd0153bc05a3ffc8592dfaf35b4e8014127e6e1b352d7c18462d49a1ed7a5035"
+metafile = true
+
+[[files]]
+file = "mods/ftb-library-forge.pw.toml"
+hash = "ef18650c80d023eb64b4229d0cd486cb419209f4f8bbbbc4bff7729f62225e6e"
+metafile = true
+
+[[files]]
+file = "mods/ftb-ultimine-forge.pw.toml"
+hash = "07bff31311b0d6539a431ef8099631a6406fd1e5829e8f0f5eda8434e8b65f84"
 metafile = true
 
 [[files]]
