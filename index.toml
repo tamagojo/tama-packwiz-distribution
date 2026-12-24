@@ -2296,6 +2296,11 @@ hash = "dc86b743e13b62aa80f0b4c40919b75218cc0657f61591c05ce136819fa1f806"
 metafile = true
 
 [[files]]
+file = "mods/hexa-tinkers-construct-unofficial-port.pw.toml"
+hash = "d0378c8775b9ea1c8670c0ec9f7771bca67d30f6968b6c9f31d101dfce9bf606"
+metafile = true
+
+[[files]]
 file = "mods/hexal-0.3.1-NEOFORGE-DEVEL-pre-13.jar"
 hash = "baa8d266fd1e7b710dbb3a1ab83978964a4032471a0e1810d6e06548fef86048"
 
