@@ -1837,6 +1837,11 @@ hash = "0d6505ebe5ec8e536499e02dfb06ac55de106b3fc7034661fe0c065771bb18ed"
 metafile = true
 
 [[files]]
+file = "mods/athena-ctm.pw.toml"
+hash = "f54cf71372645810ce22b0ba68e706139565437150e4cfd22bde4c14606099c4"
+metafile = true
+
+[[files]]
 file = "mods/azimuth-api.pw.toml"
 hash = "a14aa30b199bcc4fb3b382327be7cabb22ce03d8e780f68c3b8307136f0589d7"
 metafile = true
@@ -1879,6 +1884,11 @@ metafile = true
 [[files]]
 file = "mods/chatanimation.pw.toml"
 hash = "452225b42720ba432bda88e31ec4fc11bd8783ae078012a5dca8bb2946f43079"
+metafile = true
+
+[[files]]
+file = "mods/chipped.pw.toml"
+hash = "24c6c3fe917ffbcef04e788dec3e003d0ed03433bc00f9cf4f23fe9b85636aa7"
 metafile = true
 
 [[files]]
@@ -2251,6 +2261,11 @@ hash = "07bff31311b0d6539a431ef8099631a6406fd1e5829e8f0f5eda8434e8b65f84"
 metafile = true
 
 [[files]]
+file = "mods/fusion-connected-textures.pw.toml"
+hash = "f25471ce00d7f5b4f81c43abc3d196d32fd764b3e121ce5d80b7f8df0bc5395c"
+metafile = true
+
+[[files]]
 file = "mods/fwa.pw.toml"
 hash = "5cb0fee9ac71abdbf93795aa9383f224916b47fd2d9a92df7be9c31a716a2ac4"
 metafile = true
@@ -2559,6 +2574,16 @@ hash = "58f3d4eab0d76658dc4a983f3b42ae6d10bd71e1fddc58827bc1c6d54cb37a80"
 metafile = true
 
 [[files]]
+file = "mods/rechiseled.pw.toml"
+hash = "440c4c5250aff45a46601eaedf2a45d6f96f1ccdbce6c535d39248b4fa749697"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-lib.pw.toml"
+hash = "c0b066684294c33972d562e0cb08ea17b2d31bcf86cd1d6c63b8e968f0eac7a2"
+metafile = true
+
+[[files]]
 file = "mods/rustic-delight.pw.toml"
 hash = "ac9db8b319aa7a53d06c5209998dcf8a2d9a6bd17fbd14c3f6dd859727d434a7"
 metafile = true
@@ -2641,6 +2666,16 @@ metafile = true
 [[files]]
 file = "mods/subterrous.pw.toml"
 hash = "e5e9d731d240f762949217684603c41e21a5ce579d8908de425a12ce5f06ccc4"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642s-config-lib.pw.toml"
+hash = "62bd7012826fdcccf17a089055be67f87fb7335c88e73efc52bc9e51a1bf3188"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642s-core-lib.pw.toml"
+hash = "5c98e0e94eeb4867266a1d3cfabafa3f31922e8022b2228b80a250cf13b81a10"
 metafile = true
 
 [[files]]
