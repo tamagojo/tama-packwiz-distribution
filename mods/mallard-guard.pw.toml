@@ -1,0 +1,12 @@
+filename = 'mallardguard-1.57d.jar'
+name = 'Mallard Guard - Immersive Parrying'
+side = 'both'
+
+[download]
+hash = 'dbf5c36e8e9ed687fb788f29f923dfa3918c76ba277b00134c0a544f68a0a8ba7192c2cff2b80607924b200cfa42d312b6e81447d496b2509b023983011d0bd4'
+hash-format = 'sha512'
+url = 'https://cdn.modrinth.com/data/hKDfGDYe/versions/shy3m4pq/mallardguard-1.57d.jar'
+
+[update.modrinth]
+mod-id = 'hKDfGDYe'
+version = 'shy3m4pq'

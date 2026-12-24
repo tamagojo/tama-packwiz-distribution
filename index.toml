@@ -1788,7 +1788,7 @@ hash = "53625bbb6873458bba9747ea746277c41fb1c6506b074136b31051272e89d5a7"
 
 [[files]]
 file = "mods/LaFaFight-1.0.0.jar"
-hash = "252b56475ffd7ee2f33fa2c4bd5d1a645de17ba78e128aef89d9e62ce11ee0b4"
+hash = "514fe604a28cc96a17698bac7993514413dafb9ad8294512567fae191d2ea138"
 
 [[files]]
 file = "mods/LaFaGuns.jar"
@@ -2428,6 +2428,11 @@ metafile = true
 [[files]]
 file = "mods/magical-psi-revival.pw.toml"
 hash = "b0fb8a03797c5787f4e887457122bae3bd471ff250f24ef5c42b7932cbe0915a"
+metafile = true
+
+[[files]]
+file = "mods/mallard-guard.pw.toml"
+hash = "ec4db71f30867aa9f676006e082fe9fd7c40dfdab15d1f075d12d71abad5b067"
 metafile = true
 
 [[files]]
