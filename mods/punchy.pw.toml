@@ -1,0 +1,17 @@
+name = "Punchy! - First person animations"
+side = "both"
+filename = "punchy-3.2c-neoforge-1.21.1.jar"
+
+[update.curseforge]
+file-id = 10142462
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "531ec97da41bab8212ba3dbae4525bfea9e908be"
+
+[option]
+optional = true
+
+description = "Fancy first person animations. If people end up using this, let me know of any issues or incompatibilities because there WILL be some."
+project-id = 1374153

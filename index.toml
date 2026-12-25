@@ -1817,6 +1817,11 @@ hash = "e3ea6c1ae49cfdb68008b673687d013a8b75d53fc2cc66ba2d1677dc51b929b0"
 metafile = true
 
 [[files]]
+file = "mods/analog-audio.pw.toml"
+hash = "3caeedb410273feeb89f698736496094bd80a32fa37d5e17e5211d86f314c91a"
+metafile = true
+
+[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "716d930feff599bf9ce732e05979fbae8025dc8a3c13ccf4f1cb207a70883bc6"
 metafile = true
@@ -1869,6 +1874,11 @@ metafile = true
 [[files]]
 file = "mods/caelus.pw.toml"
 hash = "992b0dca9683f225fc774d779762d18a009f2d82b9d051e7c0b55a33a95d9238"
+metafile = true
+
+[[files]]
+file = "mods/camera-mod.pw.toml"
+hash = "d73746f2d5a95c4bd1f09649b21d170830b9c8173aff3b6490f999d1a35c322c"
 metafile = true
 
 [[files]]
@@ -2201,6 +2211,16 @@ hash = "e0ad7cb6cf33d7958b7c9b7af321807190adf45ada89d65892fe2d437fe3024d"
 metafile = true
 
 [[files]]
+file = "mods/exposure-polaroid.pw.toml"
+hash = "5d2c7666928f62d709f6890e20dd77de984837476ba181ef7f3c5e8acbe0a8d1"
+metafile = true
+
+[[files]]
+file = "mods/exposure.pw.toml"
+hash = "2c88d3eceb7be9c5964ca32c24612ca08d7326b4cb06104e98d56efa777de640"
+metafile = true
+
+[[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
 hash = "df3067d110b603115321ce67f9839cdbd9d7105551215b8e354f8d058fa8511d"
 metafile = true
@@ -2401,6 +2421,16 @@ hash = "52be2f8af37fa9a10f817b3a676e56c9cdf33a3632048d8e922312878244b794"
 metafile = true
 
 [[files]]
+file = "mods/labels.pw.toml"
+hash = "a062ae32ce689240dd304e4e0427145b281d6221e5464282ca629cf5f064746f"
+metafile = true
+
+[[files]]
+file = "mods/lamplib.pw.toml"
+hash = "8731bda148a2791a0ac90b14e907f4fef73096e70a0427543b3f3381b3dcefb8"
+metafile = true
+
+[[files]]
 file = "mods/ldlib.pw.toml"
 hash = "10a80a4137ec5edc68bc01534fdab61440bf73d56c528f565d979e8d103ea9bf"
 metafile = true
@@ -2477,7 +2507,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "e76597d2a6e250298c0c377b8541926e12aef59bfe73a6d7b062ee9e5881c798"
+hash = "a6d31caa637ebc8c85f504093b244a7ce715b89ffb99b2a067d9e891498df93d"
 metafile = true
 
 [[files]]
@@ -2569,6 +2599,11 @@ hash = "40c7f3e1346a776603fc6fc510709fc445a6084fc30c6817f64dd1a24651e7d8"
 metafile = true
 
 [[files]]
+file = "mods/punchy.pw.toml"
+hash = "b74d4160d731036a72b1b2f909d04c9b8498471b463454a682a75ae4ffe51b27"
+metafile = true
+
+[[files]]
 file = "mods/pym.pw.toml"
 hash = "58f3d4eab0d76658dc4a983f3b42ae6d10bd71e1fddc58827bc1c6d54cb37a80"
 metafile = true
@@ -2621,6 +2656,11 @@ metafile = true
 [[files]]
 file = "mods/scalablelux.pw.toml"
 hash = "9d9330972174ff5c68779f15ecd7023b357eb2e0a5bdc99b63ca7768e90616f1"
+metafile = true
+
+[[files]]
+file = "mods/scholar.pw.toml"
+hash = "dba3f7968ab168ac443542ad28e3d4df82cc941a045eadf43b18a82207d82998"
 metafile = true
 
 [[files]]
@@ -2746,6 +2786,16 @@ metafile = true
 [[files]]
 file = "mods/vanillabackport.pw.toml"
 hash = "f9bb353f4967992bf5a39ad2dc97776969f177130dfd6d596ba1b60eaab0886b"
+metafile = true
+
+[[files]]
+file = "mods/vista-aero.pw.toml"
+hash = "7589f6544d41f61e1975c90a51497385406d97dda9703a88647927f671cc56bb"
+metafile = true
+
+[[files]]
+file = "mods/vista.pw.toml"
+hash = "767d3bcbf33215c901eb841d097d7bf3da2401944e090411e6afecb89425df87"
 metafile = true
 
 [[files]]
