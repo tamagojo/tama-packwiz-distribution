@@ -1791,10 +1791,6 @@ file = "mods/LaFaFight-1.0.0.jar"
 hash = "514fe604a28cc96a17698bac7993514413dafb9ad8294512567fae191d2ea138"
 
 [[files]]
-file = "mods/LaFaGuns.jar"
-hash = "a3ab9af3f4099eaa0b1e185b81b493b5e52930bcac93962d0243b6cb0d201723"
-
-[[files]]
 file = "mods/LaFaSable.jar"
 hash = "a50df73b7001b40fd522c39bb89955718226ccd12b417ecdb2b7cd3d81cbb511"
 
@@ -2153,6 +2149,11 @@ metafile = true
 [[files]]
 file = "mods/emf-compat-core.pw.toml"
 hash = "02da0e08e5e62158b20f6c613562a273d5561d0e55340885049d4d09d701b94e"
+metafile = true
+
+[[files]]
+file = "mods/emf-compat-exposure.pw.toml"
+hash = "40bd70ef234f70655782ed708628201cad23680e5daf7bd09a83294511401da5"
 metafile = true
 
 [[files]]

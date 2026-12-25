@@ -1,0 +1,13 @@
+name = "EMF Compat: Exposure"
+filename = "emf_compat_exposure_neoforge_1.21.1_1.0.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/mHqWFw6Z/versions/nEKhsjXJ/emf_compat_exposure_neoforge_1.21.1_1.0.1.jar"
+hash-format = "sha512"
+hash = "779b8e646d74bae0b8784ffd72fd146f0f3e8168c2e52a16062a96cad430da329db82ecaa46c1e882761d6a17965913d5ca01c94ed630451feaf45dc20c5d348"
+
+[update]
+[update.modrinth]
+mod-id = "mHqWFw6Z"
+version = "nEKhsjXJ"
