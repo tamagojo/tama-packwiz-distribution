@@ -1943,6 +1943,11 @@ hash = "b6b702e432d0a9089ab5ccbf0c83951f6afe1315822c668659b8b04e4f3b99f7"
 metafile = true
 
 [[files]]
+file = "mods/cosmetic-armor-reworked-forked.pw.toml"
+hash = "a46ca4af9976720616c93d993965bd15317ed82746230c702c55eaf447be88fd"
+metafile = true
+
+[[files]]
 file = "mods/cosmonautics-deep-air.pw.toml"
 hash = "ee0fdf638745dfff92320b76eceef0ada67b2ac1a270dcbb70bc1b309a999d5c"
 metafile = true
@@ -2627,6 +2632,11 @@ metafile = true
 [[files]]
 file = "mods/sable-ragdoll-corpse.pw.toml"
 hash = "9c418d8a79d2e1cbe199b2e1e78d36dd51e18a0858c7de90de4e64ac7dc5484f"
+metafile = true
+
+[[files]]
+file = "mods/sable-ragdolls-cosmetic-armor-reworked-forked-compatibility.pw.toml"
+hash = "af3e380cbcf9941ab6232c588a0c9d329343f701bf3df75e67996fdf2372aca1"
 metafile = true
 
 [[files]]
