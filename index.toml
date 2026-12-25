@@ -2620,6 +2620,11 @@ hash = "440c4c5250aff45a46601eaedf2a45d6f96f1ccdbce6c535d39248b4fa749697"
 metafile = true
 
 [[files]]
+file = "mods/redomesticate.pw.toml"
+hash = "66d251d672f39321ed485afc80b34233a464c9a43845c442ab607bcfce5664eb"
+metafile = true
+
+[[files]]
 file = "mods/resourceful-lib.pw.toml"
 hash = "c0b066684294c33972d562e0cb08ea17b2d31bcf86cd1d6c63b8e968f0eac7a2"
 metafile = true
