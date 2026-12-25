@@ -2600,7 +2600,7 @@ metafile = true
 
 [[files]]
 file = "mods/punchy.pw.toml"
-hash = "b74d4160d731036a72b1b2f909d04c9b8498471b463454a682a75ae4ffe51b27"
+hash = "d73245e5c2bcb73de39dfbb20f469770dc5b3219ec637c78177aad5d1afa05c5"
 metafile = true
 
 [[files]]
