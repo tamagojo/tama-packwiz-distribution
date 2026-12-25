@@ -2655,11 +2655,6 @@ hash = "753db312dde944dc4278569734f2d14a7e47a9344946de3cf3b10c601ecd9764"
 metafile = true
 
 [[files]]
-file = "mods/sableragdoll-patch.pw.toml"
-hash = "efc8b5b43e91b42a3374db2619557db039e6431464051276f2a87ff1e2bbcf78"
-metafile = true
-
-[[files]]
 file = "mods/scalable-lux-x-sable-compat.pw.toml"
 hash = "0b0e6fd95cf7d73f7157fb004f6ddfbcbffcb7719f7ced24686d77f3fafe622d"
 metafile = true
