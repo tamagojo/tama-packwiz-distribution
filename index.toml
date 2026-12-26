@@ -1922,6 +1922,11 @@ hash = "9ee624f820caf21d82e85b82e14834285db3191aa718c5eddb8df1e07f405b04"
 metafile = true
 
 [[files]]
+file = "mods/concrete-lib.pw.toml"
+hash = "fc7e9125a403a1525b633bd72dccc135dec59828cecbfb400311e2c689d071d1"
+metafile = true
+
+[[files]]
 file = "mods/connector.pw.toml"
 hash = "a38d72ca403e9064338be6e0cf69532768b0c1aba8f88703a8ce74c2734da522"
 metafile = true
