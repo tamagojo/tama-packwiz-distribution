@@ -1791,6 +1791,10 @@ file = "mods/LaFaFight-1.0.0.jar"
 hash = "b60b5b2319a337e20c6f24e7af747813e62f26384623acaedc231e227ba2e479"
 
 [[files]]
+file = "mods/LaFaImagine-1.0.0.jar"
+hash = "ab86d2b2ee4f5720786464f7ed01139adaa26c8344e06b8f360b889a38de6231"
+
+[[files]]
 file = "mods/LaFaManage.jar"
 hash = "a3d414300832cf0cef646214e765ca4a5284fcd026faaee68f8d14947e11c579"
 
