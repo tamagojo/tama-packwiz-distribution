@@ -1,0 +1,12 @@
+filename = 'emf_compat_iron_spells_neoforge_1.21.1_2.1.2.jar'
+name = "EMF Compat: Iron's Spells 'n Spellbooks"
+side = 'client'
+
+[download]
+hash = '7dec63f31aada94369d898650148e424f28bd947'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 9524709
+project-id = 1629298
