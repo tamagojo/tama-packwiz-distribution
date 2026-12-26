@@ -2031,6 +2031,11 @@ hash = "aef81ca45d9269f5ec626e5bb0789f87ecd40bb86fdbd22095563294b12e52f7"
 metafile = true
 
 [[files]]
+file = "mods/create-estrogen.pw.toml"
+hash = "a4690805c7f07d1ea0fd0672ebf8413b3569b8973f7bb1d507b6e875c0090a4a"
+metafile = true
+
+[[files]]
 file = "mods/create-factory-controller.pw.toml"
 hash = "e47d25fe605d4b3bf02137c5580f5b96b80c8948aea8aea2368626486ed67807"
 metafile = true
@@ -2106,6 +2111,11 @@ hash = "d152a6dd92c2113f748f6aa580d8ada1c13247060eff3a46e884fe6646772a77"
 metafile = true
 
 [[files]]
+file = "mods/cynosure.pw.toml"
+hash = "397649a0add51225ac20bd7eee7402340313880e3e0f33637f93cf0bf7cc3c05"
+metafile = true
+
+[[files]]
 file = "mods/dashpanels.pw.toml"
 hash = "ddf0cd016b63954828035c8d0d104e01a90ea8cec9e7d4c45cfbdf4fcc222b69"
 metafile = true
@@ -2171,6 +2181,11 @@ hash = "7714bfebaf250654b2154fbda8d7bd00786d70b4f3dfe76dc51ccc4da1e6eb23"
 metafile = true
 
 [[files]]
+file = "mods/emi-create-schematics.pw.toml"
+hash = "22000677fa8a4212497f012032af8928150b0749c261323192e2b87b1f921dc3"
+metafile = true
+
+[[files]]
 file = "mods/emi-for-create-stock.pw.toml"
 hash = "cd3ffc95761459e2c509135f4178d317024ada24c345d19d1cc0dac3f70b9b0a"
 metafile = true
@@ -2213,6 +2228,11 @@ metafile = true
 [[files]]
 file = "mods/esf.pw.toml"
 hash = "7457f90de1a99108b181802a3b9f6b2be24123aa9a90860067e42e23ffce7011"
+metafile = true
+
+[[files]]
+file = "mods/estrogen.pw.toml"
+hash = "a5a1fea9907898606bb5972deb9565593048a81c1483b883e996b9eeef3468a9"
 metafile = true
 
 [[files]]
@@ -2754,6 +2774,11 @@ hash = "7ad2f79116328f1651d94c8cda9340881430d847f31fd7ca87b601bca34be002"
 metafile = true
 
 [[files]]
+file = "mods/survivalcreativity.pw.toml"
+hash = "9d7a61e7e03c1abe40191024f26d7d94a5802a821d4d22b4715edb76cb950621"
+metafile = true
+
+[[files]]
 file = "mods/sway.pw.toml"
 hash = "d64f01d1be1eae8017715be1ba7d766975df58c87da9eb8814329292aba01c8f"
 metafile = true
@@ -2771,6 +2796,11 @@ metafile = true
 [[files]]
 file = "mods/terralith.pw.toml"
 hash = "81c5c05f9ed4c07b9f027ff6c421939bb04e476075091f135d34aaa05af1f950"
+metafile = true
+
+[[files]]
+file = "mods/testosterone.pw.toml"
+hash = "6dd84e19a700479be49cdb86a2cad535970e2cab3f315ea7cd04a9aa28690e4e"
 metafile = true
 
 [[files]]

@@ -1,0 +1,12 @@
+name = "EMI: Create Schematics"
+filename = "emi_create_schematics-1.1.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/5bgqgixq/versions/hGVRaiQ5/emi_create_schematics-1.1.1.jar"
+hash-format = "sha512"
+hash = "bc71e6bfbd8ffe5bad9038302dcc155df5fe256011cc1ec5a24d77015ec84ebe46cd29d436ff2227eb94dfc04dc28eba358aa50ab825cff5a5641c9c6969f0f2"
+
+[update.modrinth]
+mod-id = "5bgqgixq"
+version = "hGVRaiQ5"
