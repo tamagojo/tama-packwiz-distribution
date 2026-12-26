@@ -1772,27 +1772,31 @@ preserve = true
 
 [[files]]
 file = "mods/HideLanternsSMP-1.0.jar"
-hash = "b0ecfc3d81d4a9ebfd4a1e91de278fa9611f922e387cc8f3f6fda02b42e0b8c2"
+hash = "08658b5420dde073f37dc1f44c6ba6eb6266ccd8c0d62e591da63762c52e4341"
 
 [[files]]
 file = "mods/LaFaAdaptive.jar"
-hash = "189c50d8775cf5e07602757cb8302965784d1e891d80c2885027546292d41a6f"
+hash = "a8ecdd1cc3ce8df5e7dcb2e8d150cb7f83ef1320e97727b35fb25eebfa828f55"
 
 [[files]]
 file = "mods/LaFaCleave-1.0.jar"
-hash = "53993d375bce4b4d5352ad80fdb5e9ee70d67b9f1a7ede92ed2fde93e2b0586e"
+hash = "98588f578aaf897ff45cdfd1f12e1a88d7f89a0b62d8e7b0e324963020bd6c5c"
 
 [[files]]
 file = "mods/LaFaDoom-1.5.jar"
-hash = "53625bbb6873458bba9747ea746277c41fb1c6506b074136b31051272e89d5a7"
+hash = "7eef587bbb8c542385ffe37da478cafdb2f9b95322b913a3dcabe4ec0696e989"
 
 [[files]]
 file = "mods/LaFaFight-1.0.0.jar"
-hash = "2530b16851a3a638632748452c9c0d967353ea3c691ca55a1cdfd4dbdbf027ae"
+hash = "b60b5b2319a337e20c6f24e7af747813e62f26384623acaedc231e227ba2e479"
+
+[[files]]
+file = "mods/LaFaManage.jar"
+hash = "a3d414300832cf0cef646214e765ca4a5284fcd026faaee68f8d14947e11c579"
 
 [[files]]
 file = "mods/LaFaSable.jar"
-hash = "a50df73b7001b40fd522c39bb89955718226ccd12b417ecdb2b7cd3d81cbb511"
+hash = "4712b11dda5bfe7e1565baf1d5649cf0ab4acc57eb030cf92f0f3032ddec93a5"
 
 [[files]]
 file = "mods/LocalGpuLog-1.1.0-neoforge-1.21.1.jar"
@@ -1800,7 +1804,7 @@ hash = "4a26af2d003391453f94262c0462140ab31e5c652ba984e010264420ab596968"
 
 [[files]]
 file = "mods/PackMenuFilters-1.0.jar"
-hash = "efa2e80fa6763552a0394d7bdde40ba62512af4a2af2fab443dfab797812d245"
+hash = "cc68cac8d58e2c341d8fc359a6ca812f1dea648fa053be1716215c1ce99024fe"
 
 [[files]]
 file = "mods/ae2.pw.toml"
