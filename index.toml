@@ -2215,11 +2215,6 @@ hash = "b53c40130b7c2f91237cf62480877414296fbea3525f2c824351c0c07f136ddb"
 metafile = true
 
 [[files]]
-file = "mods/emojiful.pw.toml"
-hash = "c94b440c43ce1028a25972ba6c97161efc31a920284e949f35f07e9a00eb0893"
-metafile = true
-
-[[files]]
 file = "mods/entity-model-features.pw.toml"
 hash = "bb0d2b1dc28b9662539d7eec71663c085539f9ca3af289e217ce965d48f06a77"
 metafile = true
