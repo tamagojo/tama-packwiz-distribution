@@ -2255,6 +2255,11 @@ hash = "e0ad7cb6cf33d7958b7c9b7af321807190adf45ada89d65892fe2d437fe3024d"
 metafile = true
 
 [[files]]
+file = "mods/explorers-compass.pw.toml"
+hash = "0670ca65c7208aa8211883fae30c935f53cad38196aac46723b10e7bbc695113"
+metafile = true
+
+[[files]]
 file = "mods/exposure-polaroid.pw.toml"
 hash = "5d2c7666928f62d709f6890e20dd77de984837476ba181ef7f3c5e8acbe0a8d1"
 metafile = true
@@ -2569,6 +2574,11 @@ hash = "02aa4dcb8fa24cffcd2182c66683c2a476a95abf53002373f953a49737a587e3"
 metafile = true
 
 [[files]]
+file = "mods/natures-compass.pw.toml"
+hash = "35acdf433fe8f8599f59975e848efdb717663c2c471d3a5dc18743799795a736"
+metafile = true
+
+[[files]]
 file = "mods/nexuslib.pw.toml"
 hash = "e24020e34416dcfc9ccb39d2a221f3b122289a7baea8c858cbffcbf0ed663992"
 metafile = true
@@ -2845,6 +2855,11 @@ metafile = true
 [[files]]
 file = "mods/turbo-for-distant-horizons.pw.toml"
 hash = "580409c8aeebe954919ee77a1519056728fa446286fbb3579424cf36a279d164"
+metafile = true
+
+[[files]]
+file = "mods/twemojichat.pw.toml"
+hash = "39c65ea1dd126066ea68ecaa8d478ce2c8b64b949bf3973283da3b9df2f31452"
 metafile = true
 
 [[files]]
