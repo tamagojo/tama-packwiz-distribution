@@ -2015,6 +2015,11 @@ hash = "578098c9d7d6510745b82527a954902a8ed0ae70524e1e4a4a30f39b48382786"
 metafile = true
 
 [[files]]
+file = "mods/create-deco.pw.toml"
+hash = "3f767e8bd0f5b73838dfdb902737992e3ea0130e2c49fe4849438a3817980b31"
+metafile = true
+
+[[files]]
 file = "mods/create-deep-seas.pw.toml"
 hash = "2e66c6b8dfb44b6e011076265ffa7bbb334da429ab889af7e0e0e8558108b129"
 metafile = true
