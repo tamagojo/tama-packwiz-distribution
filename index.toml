@@ -2203,6 +2203,11 @@ hash = "5dd17d292d4144ff660f69af9172ccc0d7dbd2fecba8dcf069f954d056fadaab"
 metafile = true
 
 [[files]]
+file = "mods/effortless-structure.pw.toml"
+hash = "07289e43e35f5e48bc2aaed1ec2d9fbd4a0af0e25604322db29100dbdd718fe6"
+metafile = true
+
+[[files]]
 file = "mods/emf-compat-core.pw.toml"
 hash = "02da0e08e5e62158b20f6c613562a273d5561d0e55340885049d4d09d701b94e"
 metafile = true
