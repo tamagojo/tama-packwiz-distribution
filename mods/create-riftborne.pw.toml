@@ -1,0 +1,13 @@
+name = "Create Riftborne"
+filename = "create-riftborne-1.21.1-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ec29d25813136253c89e92c114fcbe996c5eeeac"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10784675
+project-id = 1694600

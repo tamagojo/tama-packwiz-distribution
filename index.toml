@@ -1961,6 +1961,10 @@ hash = "a46ca4af9976720616c93d993965bd15317ed82746230c702c55eaf447be88fd"
 metafile = true
 
 [[files]]
+file = "mods/cosmonautics-26.12.310-dsable2.jar"
+hash = "9455bcd843855c3dec0ab40a8dc33bb785b57146b0a231b061876ee28a65af64"
+
+[[files]]
 file = "mods/cosmonautics-deep-air.pw.toml"
 hash = "ee0fdf638745dfff92320b76eceef0ada67b2ac1a270dcbb70bc1b309a999d5c"
 metafile = true
@@ -2007,11 +2011,6 @@ metafile = true
 [[files]]
 file = "mods/create-bits-n-bobs.pw.toml"
 hash = "2aa588c0760e81c40fae4df29e14643ddb19d40474bf177206a8f687e70b953e"
-metafile = true
-
-[[files]]
-file = "mods/create-cosmonatics.pw.toml"
-hash = "578098c9d7d6510745b82527a954902a8ed0ae70524e1e4a4a30f39b48382786"
 metafile = true
 
 [[files]]
@@ -2072,6 +2071,11 @@ metafile = true
 [[files]]
 file = "mods/create-propulsion-simulated.pw.toml"
 hash = "b577c9af1b50462a1a6ac81c41dc31812df51fafeccfe7a60a8fedf5fe302fba"
+metafile = true
+
+[[files]]
+file = "mods/create-riftborne.pw.toml"
+hash = "1a6e943af354e7fed1060ed9b6c8b45f3fc48c62bb33d66eee0f447f418d4eda"
 metafile = true
 
 [[files]]
